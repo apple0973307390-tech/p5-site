@@ -9,7 +9,7 @@ function draw() {
   if (!started) return;
 
   noStroke();
-  fill(random(255), random(255), random(255), 180);
+  fill(random(255), random(250), random(255), 180);
   circle(mouseX, mouseY, 30);
 }
 
